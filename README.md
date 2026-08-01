@@ -148,32 +148,46 @@ EcoTwin-AI/
 ```
 
 ---
-
 # 📸 Screenshots
 
-### Dashboard
+## 🏠 Dashboard
 
-(Add Dashboard Screenshot)
-
----
-
-### Green Cover Analysis
-
-(Add Analysis Screenshot)
+<p align="center">
+  <img src="screenshots/Dashboard.png" width="900">
+</p>
 
 ---
 
-### AI Assistant
+## 🌳 Green Cover Analysis
 
-(Add AI Assistant Screenshot)
+<p align="center">
+  <img src="screenshots/analysis.png" width="900">
+</p>
+
+---
+
+## 🤖 AI Assistant
+
+<p align="center">
+  <img src="screenshots/ai_assistant.png" width="900">
+</p>
 
 ---
 
-### PDF Report
+## 📄 PDF Report
 
-(Add PDF Screenshot)
+<p align="center">
+  <img src="screenshots/pdf_report.png" width="900">
+</p>
 
 ---
+
+## 🧠 U-Net Architecture
+
+<p align="center">
+  <img src="screenshots/U-net.png" width="700">
+</p>
+
 
 # ⚙ Installation
 
