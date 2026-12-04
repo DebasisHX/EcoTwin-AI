@@ -13,3 +13,18 @@ Educational institutions and university campuses increasingly use green cover as
 Modern technologies such as satellite imagery, remote sensing, geographic information systems (GIS), and computer vision are commonly used to monitor green cover. These technologies enable accurate measurement of vegetation distribution and support data-driven sustainability planning. Green cover analysis helps identify areas that require ecological improvement and allows institutions to evaluate the effectiveness of plantation initiatives over time. Metrics such as green cover percentage, vegetation density, and sustainability indices can be used to assess environmental performance and guide future decision-making.
 
 Increasing green cover is one of the most practical and cost-effective approaches to creating sustainable campuses and cities. When combined with renewable energy adoption, sustainable waste management, water conservation, and climate action initiatives, enhanced vegetation cover can significantly improve overall environmental performance. Continuous monitoring and management of green cover contribute to healthier ecosystems, improved climate resilience, and long-term sustainability outcomes. As environmental challenges continue to grow, maintaining and expanding green cover remains a critical strategy for building greener, healthier, and more sustainable communities.
+Green cover is the percentage of land occupied by vegetation—such as trees, shrubs, and grasslands—used to measure ecological health and sustainability.
+
+Climate & Air Quality: Plants absorb carbon dioxide, act as carbon sinks, and filter dust and pollutants from the air.
+
+Urban Cooling: Vegetation reduces the urban heat island effect through shade and evapotranspiration, lowering temperatures and air-conditioning demand.
+
+Biodiversity: Vegetated areas—especially those with native species—provide essential habitats and food for local wildlife and pollinators.
+
+Soil & Water Management: Roots stabilize soil, prevent erosion, reduce stormwater runoff, and improve groundwater recharge.
+
+Campus & Human Well-being: Green spaces improve aesthetics, encourage outdoor activity, and boost mental health, making green cover a key sustainability metric for universities.
+
+Tech-Driven Monitoring: Satellite imagery, GIS, remote sensing, and computer vision track vegetation density to guide data-driven plantation and restoration efforts.
+
+Overall, expanding and monitoring green cover is a practical, cost-effective way to build climate-resilient, sustainable cities and campuses.
